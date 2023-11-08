@@ -2,7 +2,9 @@
 ## Introduction
 This is the web interface for the Raspberry Pi Internet radio software **radiod**.
 It requires the Music Player Daemon (**MPD**) and the Bob Rathbone **radiod** software to be installed first.
+
 The main web interface to the MPD player is called **O!MPD**: [https://ompd.pl/](https://ompd.pl/)
+
 The **radiod** software can be found at [https://github.com/bobrathbone/piradio6](https://github.com/bobrathbone/piradio6)
 ## Installation
 The source of **radioweb** is designed to be distributed as two debian packages (32-bit and 64-bit).
@@ -27,7 +29,7 @@ How to build the radiod web interface
     cd ~develop/pi/radioweb
 
 
-Updating O!MPD from GitHub
+## Updating O!MPD from GitHub
 ```
 cd
 git clone https://github.com/ArturSierzant/OMPD/`
@@ -75,18 +77,26 @@ Do this for each of the other schemes in the skin directory
 
 Run a build to create new version 
 ---------------------------------
-Save original package flie piradio_web.tar.gz 
+Save original package file piradio_web.tar.gz
+``` 
     cd ~develop/pi/radioweb
     cp piradio_web.tar.gz ~/piradio_web.tar.gz.save
+```
 Make a backup of the changed web pages. 
+```
     sudo tar -cvf newradioweb.tar /var/www/html /usr/lib/cgi-bin
+```
 Overwrite the development pages with the tested live pages
+```
     cd ~develop/pi/radioweb
     tar -xvf newradioweb.tar
-Build new package
-    Change the version number in the radiodweb package definition file  
+```
+### Build new package
+Change the version number in the radiodweb package definition file 
+ 
 Run the new build
-    ./build.sh or ./build.sh
+
+./build.sh or ./build64.sh depending on the system architecture.
 
 sss
 ***
