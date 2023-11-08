@@ -94,10 +94,13 @@ Overwrite the development pages with the tested live pages
 ### Build new package
 Change the version number in the radiodweb package definition file 
  
-Run the new build
+Create the new build
+`./build.sh`
+or
+`./build64.sh `
+depending on the system architecture.
 
-./build.sh or ./build64.sh depending on the system architecture.
-
-sss
 ***
+
+
 
