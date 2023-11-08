@@ -32,7 +32,7 @@ How to build the radiod web interface
 ## Updating O!MPD from GitHub
 ```
 cd
-git clone https://github.com/ArturSierzant/OMPD/`
+git clone https://github.com/ArturSierzant/OMPD/
 mv OMPD ompd
 tar -cvf ompd.tar ompd
 cd /var/www/html
