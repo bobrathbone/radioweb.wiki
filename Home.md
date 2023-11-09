@@ -35,8 +35,9 @@ git clone https://github.com/bobrathbone/radioweb
 cd radioweb
 ./setup.sh
 ```
-3) When the setup script finishes setting up the build environment run the build
-Run ./build.sh for the 32-bit system or ./build64.sh for a 64-bit system
+3) When the setup script finishes setting up the build environment run the build.
+
+Run `./build.sh` for the 32-bit system or `./build64.sh` for a 64-bit system
 
 ## Updating O!MPD from GitHub
 ```
