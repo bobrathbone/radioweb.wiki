@@ -11,6 +11,7 @@ The source of **radioweb** is designed to be distributed as two debian packages 
 * radiodweb_3.0_armhf.deb - 32-bit system
 * radiodweb_3.0_arm64.deb - 64-bit system
 ### Files
+* setup.sh - Script to set up the build environment
 * buildweb.sh - 32-bit build script
 * buildweb64.sh - 64-bit build script  
 * radiodweb - 32-bit package definition file
@@ -22,12 +23,20 @@ The source of **radioweb** is designed to be distributed as two debian packages 
 
 How to build the radiod web interface
 
-1) First install the last known radioweb package, for example radiodweb_3.0_armhf.deb
-    sudo dpkg -i radiodweb_3.0_armhf.deb
-2) Change to /var/www/html and make changes to web pages (including the ompd directory)
-3) Once changes tested and OK change to the radioweb package  development directory
-    cd ~develop/pi/radioweb
-
+1) Make a development directory and clone the radioweb software into it 
+```
+cd
+mkdir -p develop/pi
+cd develop/pi
+git clone https://github.com/bobrathbone/radioweb
+```
+2) Run the setup script
+```
+cd radioweb
+./setup.sh
+```
+3) When the setup script finishes setting up the build environment run the build
+Run ./build.sh for the 32-bit system or ./build64.sh for a 64-bit system
 
 ## Updating O!MPD from GitHub
 ```
